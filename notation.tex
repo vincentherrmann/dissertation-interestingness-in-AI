@@ -1,0 +1,81 @@
+\chapter*{Notation and Acronyms}
+\addcontentsline{toc}{chapter}{Notation and Acronyms}
+\markboth{Notation and Acronyms}{Notation and Acronyms}
+
+%\vspace{-1cm}
+\subsection*{Acronyms and Abbreviations}
+
+\begin{tabularx}{\textwidth}{l X}
+\toprule
+\textbf{Acronym} & \textbf{Description} \\
+\midrule
+\textbf{AI} & Artificial Intelligence \\
+\textbf{AIT} & Algorithmic Information Theory \\
+\textbf{ARS} & Augmented Random Search \\
+\textbf{BB} & Busy Beaver (function) \\
+\textbf{BCE} & Binary Cross-Entropy \\
+\textbf{BF} & Brainfuck (programming language) \\
+\textbf{BOS / EOS} & Beginning of Sequence / End of Sequence \\
+\textbf{CM} & Controller-Model (framework) \\
+\textbf{CoT} & Chain-of-Thought \\
+\textbf{DDPG} & Deep Deterministic Policy Gradient \\
+\textbf{DWSNet} & Deep Weight Space Network \\
+\textbf{FWP} & Fast Weight Programmer \\
+\textbf{GoGePo} & Goal-Conditioned Generators of Deep Policies \\
+\textbf{GRPO} & Group Relative Policy Optimization \\
+\textbf{ICLL} & In-Context Language Learning \\
+\textbf{KL} & Kullback--Leibler (divergence) \\
+\textbf{LLM} & Large Language Model \\
+\textbf{LSTM} & Long Short-Term Memory \\
+\textbf{MDL} & Minimum Description Length \\
+\textbf{MDP} & Markov Decision Process \\
+\textbf{MLP} & Multi-Layer Perceptron \\
+\textbf{MSE} & Mean Squared Error \\
+\textbf{MTD} & Multiple Token Divergence \\
+\textbf{MTP} & Multiple Token Prediction \\
+\textbf{NLL} & Negative Log-Likelihood \\
+\textbf{OOD} & Out-of-Distribution \\
+\textbf{PCA} & Principal Component Analysis \\
+\textbf{PFA} & Probabilistic Finite Automaton \\
+\textbf{PHi} & Prediction of Hidden States \\
+\bottomrule
+\end{tabularx}
+
+\begin{tabularx}{\textwidth}{l X}
+\toprule
+\textbf{Acronym} & \textbf{Description} \\
+\midrule
+\textbf{RL} & Reinforcement Learning \\
+\textbf{RNN} & Recurrent Neural Network \\
+\textbf{SAC} & Soft Actor-Critic \\
+\textbf{SGD} & Stochastic Gradient Descent \\
+\textbf{TD3} & Twin Delayed Deep Deterministic Policy Gradient \\
+\textbf{t-SNE} & $t$-Distributed Stochastic Neighbor Embedding \\
+\textbf{UDRL} & Upside-Down Reinforcement Learning \\
+\textbf{VAE} & Variational Autoencoder \\
+\bottomrule
+\end{tabularx}
+
+
+\subsection*{Mathematical Notation}
+
+\begin{tabularx}{\textwidth}{l X}
+\toprule
+\textbf{Symbol} & \textbf{Meaning} \\
+\midrule
+$\mathcal{V}$ & Finite vocabulary of discrete tokens. \\
+$\mathcal{V}^*$ & Kleene closure of $\mathcal{V}$; the set of all finite-length token sequences over alphabet $\mathcal{V}$, including $\emptyset$. \\
+$\{0, 1\}^*$ & The set of all finite binary strings. \\
+$x = (x_1, \dots, x_L)$ & A sequence or string of length $|x| = L$. \\
+$x_{<t}$ & Prefix sequence $(x_1, \dots, x_{t-1})$ up to position $t-1$, with $x_{<1} \coloneq \emptyset$. \\
+$x_{a:b}$ & Contiguous subsequence $(x_a, x_{a+1}, \dots, x_b)$. \\
+$\# A$ or $|A|$ & Cardinality of a finite set $A$, or length of a sequence. \\
+$\mathbf{1}[\cdot]$ & Iverson bracket / indicator function; evaluates to 1 if condition holds, 0 otherwise. \\
+$K(x)$ & Prefix-free Kolmogorov complexity of string $x$ on a universal prefix Turing machine. \\
+$C(x)$ & Plain Kolmogorov complexity of string $x$. \\
+$D_{\mathrm{KL}}(p \,\|\, q)$ & Kullback--Leibler divergence from probability distribution $q$ to distribution $p$. \\
+$I(X; Y)$ & Mutual information between random variables $X$ and $Y$. \\
+$p^{\otimes N}$ & $N$-fold product distribution ($N$ independent, identically distributed samples). \\
+$\nabla_\theta$ & Gradient vector with respect to parameter vector $\theta$. \\
+\bottomrule
+\end{tabularx}
